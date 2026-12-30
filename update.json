@@ -1,5 +1,5 @@
 {
-  "version": "2.8.7",
+  "version": "2.8.8",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "Сделан более плавный и спокойный движущийся фон главного меню (6-секундный субпиксельный цикл)"
+  "changelog": "Добавлена собственная спокойная эмбиент-музыка EboboSMP в главном меню игры"
 }
