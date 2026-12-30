@@ -1,5 +1,5 @@
 {
-  "version": "2.7.4",
+  "version": "2.7.5",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "Исправлена кнопка закрытия (крестик) в установщике, деинсталляторе и лаунчере"
+  "changelog": "Изменена подсказка в поле никнейма на «Например: Player»"
 }
