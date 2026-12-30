@@ -1,5 +1,5 @@
 {
-  "version": "2.7.5",
+  "version": "2.7.6",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "Изменена подсказка в поле никнейма на «Например: Player»"
+  "changelog": "Мгновенная проверка обновлений через GitHub Releases API без 5-минутной задержки кэша"
 }
