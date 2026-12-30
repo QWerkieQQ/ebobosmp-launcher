@@ -1,5 +1,5 @@
 {
-  "version": "2.7.11",
+  "version": "2.7.12",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "Исправлена ссылка входа Microsoft (без ошибки first party app) и визуально неактивная кнопка «Войти через Microsoft» во время входа"
+  "changelog": "Исправлено главное меню игры: активирован customizablemenus.txt для FancyMenu 3.11 — теперь в меню ровно 2 кнопки (Подключиться и Настройки)"
 }
