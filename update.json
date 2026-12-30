@@ -1,5 +1,5 @@
 {
-  "version": "2.8.9",
+  "version": "2.8.10",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "Добавлено обязательное окно условий использования и правовой информации при первом запуске лаунчера"
+  "changelog": "Настроена миникарта Xaero's Minimap: по умолчанию на радаре отображаются только игроки (мобы и предметы скрыты)"
 }
