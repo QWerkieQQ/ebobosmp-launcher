@@ -1,5 +1,5 @@
 {
-  "version": "2.5.1",
+  "version": "2.5.2",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "Меню входа и настроек перед подключением к серверу и чистые статусы"
+  "changelog": "Рабочий полный деинсталлятор (удаляет лаунчер, ярлыки, настройки и всю игру)"
 }
