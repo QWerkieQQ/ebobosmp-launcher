@@ -1,5 +1,5 @@
 {
-  "version": "2.5.4",
+  "version": "2.5.5",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "Фирменный графический деинсталлятор (удаляет лаунчер, игру и самого себя)"
+  "changelog": "Деинсталлятор теперь сохраняет Java при удалении игры"
 }
