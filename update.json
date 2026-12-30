@@ -1,5 +1,5 @@
 {
-  "version": "2.7.0",
+  "version": "2.7.1",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "Добавлены красивые анимации мобов: Fresh Animations + EMF + ETF (автоматическая установка и включение)"
+  "changelog": "Точный прогресс загрузки (скачано, осталось, скорость) и исправлены статусы запуска игры"
 }
