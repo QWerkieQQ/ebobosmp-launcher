@@ -1,5 +1,5 @@
 {
-  "version": "2.7.3",
+  "version": "2.7.4",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "Исправлено полное самоудаление деинсталлятора unins000.exe и папки лаунчера после удаления"
+  "changelog": "Исправлена кнопка закрытия (крестик) в установщике, деинсталляторе и лаунчере"
 }
