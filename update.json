@@ -1,5 +1,5 @@
 {
-  "version": "2.8.11",
+  "version": "2.8.12",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "Добавлен мод Customizable Player Models (3D-скины, крылья, хвосты, уши и кастомные модели игроков) + на миникарте теперь всегда отображаются аватары скинов игроков"
+  "changelog": "Критическое исправление: встроен независимый движок запуска Minecraft внутрь лаунчера — исправлена ошибка «Не удалось запустить игру» на новых ПК и у других пользователей"
 }
