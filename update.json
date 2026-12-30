@@ -1,5 +1,5 @@
 {
-  "version": "2.8.8",
+  "version": "2.8.9",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "Добавлена собственная спокойная эмбиент-музыка EboboSMP в главном меню игры"
+  "changelog": "Добавлено обязательное окно условий использования и правовой информации при первом запуске лаунчера"
 }
