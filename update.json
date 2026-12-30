@@ -1,5 +1,5 @@
 {
-  "version": "2.8.5",
+  "version": "2.8.6",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "Добавлен Iris Shaders (совместимый с Sodium 0.8) — поддержка любых шейдеров в Настройках графики"
+  "changelog": "Исправлена сетка лаунчера — блок «Новые релизы» прокручивается внутри себя и больше не сдвигает кнопки"
 }
