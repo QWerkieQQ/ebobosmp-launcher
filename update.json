@@ -1,5 +1,5 @@
 {
-  "version": "2.7.6",
+  "version": "2.7.7",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "Мгновенная проверка обновлений через GitHub Releases API без 5-минутной задержки кэша"
+  "changelog": "Вход Microsoft: код подтверждения теперь показывается прямо в лаунчере, автоматически копируется в буфер обмена и подставляется в браузер"
 }
