@@ -1,5 +1,5 @@
 {
-  "version": "2.8.4",
+  "version": "2.8.5",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "Анимированный движущийся фон главного меню, плавное появление кнопок и переливающийся неоновый блик при наведении"
+  "changelog": "Добавлен Iris Shaders (совместимый с Sodium 0.8) — поддержка любых шейдеров в Настройках графики"
 }
