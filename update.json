@@ -1,5 +1,5 @@
 {
-  "version": "2.8.6",
+  "version": "2.8.7",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "Исправлена сетка лаунчера — блок «Новые релизы» прокручивается внутри себя и больше не сдвигает кнопки"
+  "changelog": "Сделан более плавный и спокойный движущийся фон главного меню (6-секундный субпиксельный цикл)"
 }
