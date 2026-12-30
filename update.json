@@ -1,5 +1,5 @@
 {
-  "version": "2.7.2",
+  "version": "2.7.3",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "В меню игры оставлены только 2 кнопки (Подключиться и Настройки), кнопка запуска в лаунчере явно неактивна пока игра открыта"
+  "changelog": "Исправлено полное самоудаление деинсталлятора unins000.exe и папки лаунчера после удаления"
 }
