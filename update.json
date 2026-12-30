@@ -1,5 +1,5 @@
 {
-  "version": "2.5.5",
+  "version": "2.6.0",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "Деинсталлятор теперь сохраняет Java при удалении игры"
+  "changelog": "Большое обновление строительства и мебели: Handcrafted, Supplementaries, Macaw's (крыши, окна, двери, мосты), Rechiseled"
 }
