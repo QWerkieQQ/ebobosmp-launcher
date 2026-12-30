@@ -1,5 +1,5 @@
 {
-  "version": "2.8.1",
+  "version": "2.8.2",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "В левой панели лаунчера добавлена лента последних релизов и изменений прямо с GitHub"
+  "changelog": "Добавлен ресурспак Fragrant Flowers: Expanded (устанавливается и включается автоматически)"
 }
