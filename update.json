@@ -1,5 +1,5 @@
 {
-  "version": "2.5.3",
+  "version": "2.5.4",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "Кнопка обновления перенесена в шапку, ничего не сдвигается"
+  "changelog": "Фирменный графический деинсталлятор (удаляет лаунчер, игру и самого себя)"
 }
