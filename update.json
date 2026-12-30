@@ -1,5 +1,5 @@
 {
-  "version": "2.7.12",
+  "version": "2.8.0",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "Исправлено главное меню игры: активирован customizablemenus.txt для FancyMenu 3.11 — теперь в меню ровно 2 кнопки (Подключиться и Настройки)"
+  "changelog": "Фирменное главное меню игры: 3D-логотип EBOBOSMP вместо Minecraft, фон с параллаксом и убраны боковые кнопки модов"
 }
