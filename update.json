@@ -1,5 +1,5 @@
 {
-  "version": "2.8.2",
+  "version": "2.8.3",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "Добавлен ресурспак Fragrant Flowers: Expanded (устанавливается и включается автоматически)"
+  "changelog": "Кастомные неоновые кнопки в главном меню игры, кнопка «Выйти из игры» и тёмная обводка окна с неоновой рамкой"
 }
