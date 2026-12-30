@@ -1,5 +1,5 @@
 {
-  "version": "2.7.8",
+  "version": "2.7.9",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "Добавлена кнопка отмены входа Microsoft и автоматический сброс прогресс-бара при переключении на автономный режим"
+  "changelog": "Добавлена пошаговая инструкция по входу через Microsoft во вкладке Microsoft"
 }
