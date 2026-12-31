@@ -1,5 +1,5 @@
 {
-  "version": "2.8.22",
+  "version": "2.8.23",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "Добавлен мод Hands-On Delight (+ Diegesis) — интерактивная 3D-готовка прямо в мире (нарезка ножом, готовка в кастрюле и на сковороде мышкой без меню) поверх Farmer's Delight"
+  "changelog": "Удалён CPM (больше нет лишних кнопок и конфликта с клавишей G) — вместо него добавлены Skin Restorer на сервере (/skin set) и 3D Skin Layers на клиенте для объёмного второго слоя скинов"
 }
