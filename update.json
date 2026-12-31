@@ -1,5 +1,5 @@
 {
-  "version": "2.8.23",
+  "version": "2.8.24",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "Удалён CPM (больше нет лишних кнопок и конфликта с клавишей G) — вместо него добавлены Skin Restorer на сервере (/skin set) и 3D Skin Layers на клиенте для объёмного второго слоя скинов"
+  "changelog": "Добавлен мод Quick Skin — загрузка собственных .png файлов скинов прямо с ПК (включая HD-скины, перетаскивание в окно, плащи и скрытие брони) в меню паузы Esc с мгновенной синхронизацией на сервере"
 }
