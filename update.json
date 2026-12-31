@@ -1,5 +1,5 @@
 {
-  "version": "2.8.25",
+  "version": "2.8.26",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "Полный русский перевод мода Quick Skin (все 631 строка, включая кнопки импорта, настройки, HUD, ошибки и все плащи) — вшит в лаунчер и включается автоматически"
+  "changelog": "Добавлен мод Open Parties and Claims — создание кланов/групп, выбор цвета и названия владений и отображение территорий кланов прямо на карте Xaero's World Map и миникарте"
 }
