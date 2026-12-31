@@ -1,5 +1,5 @@
 {
-  "version": "2.8.24",
+  "version": "2.8.25",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "Добавлен мод Quick Skin — загрузка собственных .png файлов скинов прямо с ПК (включая HD-скины, перетаскивание в окно, плащи и скрытие брони) в меню паузы Esc с мгновенной синхронизацией на сервере"
+  "changelog": "Полный русский перевод мода Quick Skin (все 631 строка, включая кнопки импорта, настройки, HUD, ошибки и все плащи) — вшит в лаунчер и включается автоматически"
 }
