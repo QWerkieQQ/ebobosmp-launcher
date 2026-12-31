@@ -1,5 +1,5 @@
 {
-  "version": "2.8.31",
+  "version": "2.8.32",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "EboboSMP Guide v2.0.0: подробный 3D-гайд на 8 шагов, отключены приваты блоков на сервере, захват чужих территорий только с согласия главы (/territory claim|accept|decline), редактор и загрузка своих PNG-флагов клана (/clanflag) с отображением на карте мира и в HUD!"
+  "changelog": "EboboSMP Guide v2.1.0: добавлен отдельный 3D-гайд по Create в стиле Ponder (8 интерактивных 3D-сцен на шахматной платформе, вращаемых мышкой: валы и шестерни, водяное колесо, ветряк, механический пресс, миксер и латунь, конвейеры, дробильные колёса, паровой двигатель). Открывается кнопкой «Гайд по Create» в Esc/гайде или командой /createguide!"
 }
