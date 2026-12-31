@@ -1,5 +1,5 @@
 {
-  "version": "2.8.26",
+  "version": "2.8.27",
   "download_url": "https://github.com/QWerkieQQ/ebobosmp-launcher/releases/latest/download/EboboSMP_Setup.exe",
-  "changelog": "Добавлен мод Open Parties and Claims — создание кланов/групп, выбор цвета и названия владений и отображение территорий кланов прямо на карте Xaero's World Map и миникарте"
+  "changelog": "Добавлен Nations Mod — удобное меню всех кланов (клавиша N), управление участниками и ролями (Лидер, Зам, Офицер, Участник), союзы/войны и полная интеграция с картой Xaero и приватами OPAC"
 }
